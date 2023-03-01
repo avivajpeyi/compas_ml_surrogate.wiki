@@ -9,6 +9,12 @@ Tried sampler after training with [10 - 10 000] data points (spaced by 100). The
 | 1000 | ![surr_run_1000_corner] |
 
 
+
+[surr_run_1000_corner]: https://user-images.githubusercontent.com/15642823/221540485-e9bc1544-a1f8-4f71-9234-d0b8e7c39c8e.png
+[surr_run_500_corner]: https://user-images.githubusercontent.com/15642823/221540477-c38d2bc2-2e22-41cc-ac00-98ddfb3132df.png
+[surr_run_100_corner]: https://user-images.githubusercontent.com/15642823/221540450-756eb4b1-02c3-482c-8490-24d37a86ef25.png
+
+
 In this case, the surrogate has trained with ~500 training points.
 
 ## PP Test
@@ -27,12 +33,41 @@ Examples:
 |1892 | ![uni_1892]| |Sampler failed (nburn>nsteps)|
 
 
-
 [uni_1071]:https://user-images.githubusercontent.com/15642823/221545027-a4a3cdcf-6284-4552-8cc8-94da74be20cc.png
-[posterior_1071]: https://user-images.githubusercontent.com/15642823/221545017-b12b90f8-f571-462a-abf6-781c4d3e9824.png
-[posterior_628]: https://user-images.githubusercontent.com/15642823/221544732-3bb4f112-d4dd-47d1-a41e-81de206d18b5.png
 [uni_628]: https://user-images.githubusercontent.com/15642823/221544748-24d03710-0fb3-4311-a3c0-0a3cfd63a291.png
 [uni_1892]: https://user-images.githubusercontent.com/15642823/221545900-b608d09c-8d85-4632-ba9a-2dbde6d7f109.png
-[surr_run_1000_corner]: https://user-images.githubusercontent.com/15642823/221540485-e9bc1544-a1f8-4f71-9234-d0b8e7c39c8e.png
-[surr_run_500_corner]: https://user-images.githubusercontent.com/15642823/221540477-c38d2bc2-2e22-41cc-ac00-98ddfb3132df.png
-[surr_run_100_corner]: https://user-images.githubusercontent.com/15642823/221540450-756eb4b1-02c3-482c-8490-24d37a86ef25.png
+[posterior_1071]: https://user-images.githubusercontent.com/15642823/221545017-b12b90f8-f571-462a-abf6-781c4d3e9824.png
+[posterior_628]: https://user-images.githubusercontent.com/15642823/221544732-3bb4f112-d4dd-47d1-a41e-81de206d18b5.png
+
+## Investigating a 'biased' posterior
+
+Simulating the following system:
+
+|Data|Corner|
+|-----|------|
+|![uni_tru] | ![corner_lnl_true]|
+THIS IS THE TRUE EVENT -- True Lnl: 
+
+Now, trying to train with different amounts of data:
+![learning_curve]
+
+Sampling with different trained models (each using more data):
+|Ntrain| Corner| lnl|
+|------|--------|----|
+|100| ![n100_corner]| XX|
+|250| ![n250_corner]| XX|
+|500| ![n500_corner]| XX|
+|1000| ![n1000_corner]| XX|
+
+
+[learning_curve]: https://user-images.githubusercontent.com/15642823/222046956-86237ac7-af06-42a3-9b96-8f6acd980936.png
+[uni_tru]: https://user-images.githubusercontent.com/15642823/222046958-28e9b094-49bb-472d-8787-86e464b4be51.png
+[corner_lnl_true]: https://user-images.githubusercontent.com/15642823/222046961-d9a835f9-f446-4bce-b03f-4b25bbddccd9.png
+[n100_corner]: https://user-images.githubusercontent.com/15642823/222046954-4edd4719-39db-440f-9fa7-7a544a8884c4.png
+[n1000_corner]: https://user-images.githubusercontent.com/15642823/222046929-b299a774-81f6-4265-9751-7d6ffea3c089.png
+[n500_corner]: https://user-images.githubusercontent.com/15642823/222046943-64248ea1-c726-4977-b09a-123629aade60.png
+[n250_corner]: https://user-images.githubusercontent.com/15642823/222046948-604cd760-830f-4ca7-b6cf-eeb3d4f15cc0.png
+
+
+
+
