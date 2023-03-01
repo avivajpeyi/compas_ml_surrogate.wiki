@@ -46,18 +46,19 @@ Simulating the following system:
 |Data|Corner|
 |-----|------|
 |![uni_tru] | ![corner_lnl_true]|
-THIS IS THE TRUE EVENT -- True Lnl: 
+
+THIS IS THE TRUE EVENT -- True Lnl: -295.35
 
 Now, trying to train with different amounts of data:
 ![learning_curve]
 
 Sampling with different trained models (each using more data):
-|Ntrain| Corner| lnl|
+|Ntrain| Corner| true - pred LnL|
 |------|--------|----|
-|100| ![n100_corner]| XX|
-|250| ![n250_corner]| XX|
-|500| ![n500_corner]| XX|
-|1000| ![n1000_corner]| XX|
+|100| ![n100_corner]| 0|
+|250| ![n250_corner]| 0|
+|500| ![n500_corner]| 0.19|
+|1000| ![n1000_corner]| 0.23|
 
 
 [learning_curve]: https://user-images.githubusercontent.com/15642823/222046956-86237ac7-af06-42a3-9b96-8f6acd980936.png
