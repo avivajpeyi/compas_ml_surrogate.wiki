@@ -24,6 +24,10 @@ Still running, but atm
 1) Sampler fails for several injection sets
 2) Sometimes, the sampler finishes and the posterior looks bogus (maybe we need to increase training data/adaptive sampling). 
 
+![pp_plot_1]
+This type of pp-plot means we have over-constrained the posterior
+
+
 Examples:
 
 | idx |  detection-matrix | posterior| comments |
@@ -69,6 +73,7 @@ Sampling with different trained models (each using more data):
 [n500_corner]: https://user-images.githubusercontent.com/15642823/222046943-64248ea1-c726-4977-b09a-123629aade60.png
 [n250_corner]: https://user-images.githubusercontent.com/15642823/222046948-604cd760-830f-4ca7-b6cf-eeb3d4f15cc0.png
 
+[pp_plot_1]: https://user-images.githubusercontent.com/15642823/227379476-35d36827-587b-49ab-b988-3b23d90151c4.png
 
 
 
