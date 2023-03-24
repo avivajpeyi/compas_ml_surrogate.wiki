@@ -66,7 +66,8 @@ Here is a plot of the numerical Lnl vs surrogate Lnl when the surrogate is train
 ![model_diagnostic_err](https://user-images.githubusercontent.com/15642823/227391978-21b8c6ba-c6b9-4561-92ee-0761608dfac2.png)
 
 **QS FOR ILYA**
-What is the numerical LnL uncertainty? I should try to account for that in the GP (right now I am assuming our numerical LnL measurements are perfect). 
+What is the numerical LnL uncertainty? I should try to account for that in the GP (right now I am assuming our numerical LnL measurements are perfect). Unc in COMPAS? Unc in comsic integrator?
+
 
 
 Sampling with different trained models (each using more data):
