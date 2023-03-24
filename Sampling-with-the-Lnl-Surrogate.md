@@ -130,4 +130,5 @@ Some regions of the parameter space --> lnl ~ -inf
 
 
 
+![learning_curve](https://user-images.githubusercontent.com/15642823/227402638-77d8aa6a-0faf-44d6-8d4a-7b545b86f400.png)
 
