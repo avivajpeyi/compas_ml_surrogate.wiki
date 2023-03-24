@@ -67,7 +67,7 @@ Sampling with different trained models (each using more data):
 
 ***
 
-
+### inf Lnl bug!
 Some regions of the parameter space --> lnl ~ -inf
 
 | Uni  | Lnl Training Data  |
