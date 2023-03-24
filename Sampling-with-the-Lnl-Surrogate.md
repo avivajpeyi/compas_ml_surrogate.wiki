@@ -65,6 +65,21 @@ Sampling with different trained models (each using more data):
 |1000| ![n1000_corner]| 0.23|
 
 
+***
+
+
+Some regions of the parameter space --> lnl ~ -inf
+
+| Uni  | Lnl Training Data  |
+|------|---|
+| ![uni_inf_lnl]     |  ![cache_inf_lnl] |
+
+
+[uni_inf_lnl]: https://user-images.githubusercontent.com/15642823/227390997-132ce3d3-ec24-41eb-b3de-1dc6b552e621.png
+[cache_inf_lnl]: https://user-images.githubusercontent.com/15642823/227390875-05a644c3-ac2b-4ee5-bae9-097a022ddf45.png
+
+
+
 [learning_curve]: https://user-images.githubusercontent.com/15642823/222046956-86237ac7-af06-42a3-9b96-8f6acd980936.png
 [uni_tru]: https://user-images.githubusercontent.com/15642823/222046958-28e9b094-49bb-472d-8787-86e464b4be51.png
 [corner_lnl_true]: https://user-images.githubusercontent.com/15642823/222046961-d9a835f9-f446-4bce-b03f-4b25bbddccd9.png
