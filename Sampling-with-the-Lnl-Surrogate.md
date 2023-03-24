@@ -77,7 +77,7 @@ Sampling with different trained models (each using more data):
 
 ***
 
-### inf Lnl bug!
+### inf Lnl bug at high muz values! 
 Some regions of the parameter space --> lnl ~ -inf
 
 | Uni  | Lnl Training Data  |
