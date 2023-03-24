@@ -108,18 +108,26 @@ Some regions of the parameter space --> lnl ~ -inf
 ***
 ## Investigating model with different numbers of training points
 
+
 ![uni_inv](https://user-images.githubusercontent.com/15642823/227399574-3945c7da-564d-46da-8a0f-de830ebcc0e8.png)
 ![cache_inv](https://user-images.githubusercontent.com/15642823/227399595-27c1ca16-664c-41cb-b6e9-26644161179a.png)
 
-![model_100](https://user-images.githubusercontent.com/15642823/227399718-c7d7a498-4fee-4615-aad7-dc4d96155353.png)
-
-![model_500](https://user-images.githubusercontent.com/15642823/227399707-82d6128f-e9a3-45c3-8ce6-77c8aaf66b31.png)
-
-![model_1000](https://user-images.githubusercontent.com/15642823/227399803-4ae3e6e6-7e2b-4c44-8b0d-eecfef2c755e.png)
 
 
-![model_2000](https://user-images.githubusercontent.com/15642823/227399675-d25a2201-80d5-4b00-92af-ab959585e5ec.png)
+|N     |pic    |
+|------|-------|
+|100    |![model_100]    |
+|500    |![model_500]    |
+|1000    |![model_1000]    |
+|2000    |![model_2000]    |
 
-| | |
+[model_100]:https://user-images.githubusercontent.com/15642823/227399718-c7d7a498-4fee-4615-aad7-dc4d96155353.png
+
+[model_500]:https://user-images.githubusercontent.com/15642823/227399707-82d6128f-e9a3-45c3-8ce6-77c8aaf66b31.png
+
+[model_1000]:https://user-images.githubusercontent.com/15642823/227399803-4ae3e6e6-7e2b-4c44-8b0d-eecfef2c755e.png
+[model_2000]:https://user-images.githubusercontent.com/15642823/227399675-d25a2201-80d5-4b00-92af-ab959585e5ec.png
+
+
 
 
