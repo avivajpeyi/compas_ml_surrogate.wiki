@@ -14,12 +14,12 @@ A different version of plot:
 - bot: `imshow( log_likelihood - max(log_likelihood)) ` of data (no interpolation)
 - limit color bar from 0 to -1
 
-|  |  |
+| ln likelihood | likelihood |
 |--|--|
-| ![lnl_focused_0]  | ![lnl_focused_1]  |
+| ![lnl_focused_0]  | ![like_focused_1]  |
 
 [like_focused]:https://user-images.githubusercontent.com/15642823/229909618-0d996ab1-ab6d-425a-a7bd-6a35d110956b.png
 [orig_zoom]:https://user-images.githubusercontent.com/15642823/229909632-92fae747-6cfd-47a8-998e-f10d6f807577.png
 [orig]:https://user-images.githubusercontent.com/15642823/229909634-025e6918-acbc-4387-a402-021fa26ba1e5.png
 [lnl_focused_0]:https://user-images.githubusercontent.com/15642823/229909967-836f454b-acc8-4872-b630-4f4f4b391d3d.png
-[lnl_focused_1]:https://user-images.githubusercontent.com/15642823/229909976-d7b4a581-e097-4610-9d05-efe76a35feff.png
+[like_focused_1]:https://user-images.githubusercontent.com/15642823/229909976-d7b4a581-e097-4610-9d05-efe76a35feff.png
