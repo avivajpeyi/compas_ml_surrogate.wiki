@@ -25,6 +25,15 @@ A different version of plot:
 - resample population with N + sqrt(N) (with replacements)
 - compute list of LnL with different populations and obtain a boot-strapped LnL
 
+## Talk with Indranil 
+- LnL surface quite unsmooth, but just near the peak
+1) Maybe try to figure about a hack to "smooth out" the likelihood 
+2) Need to ensure that training data is generated near the peak -- maybe something like 'subset simulation' to hone in on 'rare' events 
+
+https://www.researchgate.net/publication/320798357_A_short_report_on_PYTHON_implementation_of_subset_simulation
+https://onlinelibrary.wiley.com/doi/epdf/10.1002/jcc.24900 https://github.com/jpmit/lennyffs
+https://github.com/hackl/pyre https://archive.org/details/arxiv-1104.3667 
+
 
 [like_focused]:https://user-images.githubusercontent.com/15642823/229909618-0d996ab1-ab6d-425a-a7bd-6a35d110956b.png
 [orig_zoom]:https://user-images.githubusercontent.com/15642823/229909632-92fae747-6cfd-47a8-998e-f10d6f807577.png
