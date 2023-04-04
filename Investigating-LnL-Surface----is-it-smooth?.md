@@ -18,6 +18,14 @@ A different version of plot:
 |--|--|
 | ![lnl_focused_0]  | ![like_focused_1]  |
 
+**Zooming in further** I am computing the likelihood and zooming in further -- this will take some time
+
+## BOOTSTRAP LnL uncertainty
+
+- resample population with N + sqrt(N) (with replacements)
+- compute list of LnL with different populations and obtain a boot-strapped LnL
+
+
 [like_focused]:https://user-images.githubusercontent.com/15642823/229909618-0d996ab1-ab6d-425a-a7bd-6a35d110956b.png
 [orig_zoom]:https://user-images.githubusercontent.com/15642823/229909632-92fae747-6cfd-47a8-998e-f10d6f807577.png
 [orig]:https://user-images.githubusercontent.com/15642823/229909634-025e6918-acbc-4387-a402-021fa26ba1e5.png
