@@ -98,3 +98,9 @@ Works with sklearn
 Hasnt been updated in 2 years
 https://github.com/ntucllab/libact
 
+
+- gpax
+
+Gaussian processes + active learning! 
+Very new, uses JAX ❤️ 
+https://github.com/ziatdinovmax/gpax/
