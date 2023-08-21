@@ -91,6 +91,10 @@ Agnostic of pytorch/sklearn/tflow
 https://github.com/NUAA-AL/alipy
 
 - libact
+Features the [active learning by learning](http://www.csie.ntu.edu.tw/~htlin/paper/doc/aaai15albl.pdf) meta-strategy that allows the machine to automatically learn the best strategy on the fly. 
+
+Works with sklearn
+
 Hasnt been updated in 2 years
 https://github.com/ntucllab/libact
 
