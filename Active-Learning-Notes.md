@@ -50,7 +50,7 @@ Also built on scipy+sklearn
 A " Bayesian active learning library" 
 Built on pytorch 
 Seems like focus on images
-
+https://baal.readthedocs.io/en/latest/notebooks/compatibility/sklearn_tutorial/
 https://baal.readthedocs.io/en/latest/
 https://arxiv.org/abs/2006.09916
 
