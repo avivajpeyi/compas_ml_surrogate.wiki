@@ -26,17 +26,26 @@
 
 ## Tutorials/worksops
 
-* PyTorch implementations: https://github.com/rmunro/pytorch_active_learning
-* 
-
+* [Google's Active Learning Playground](https://github.com/google/active-learning): This is a python module for experimenting with different active learning algorithms.
+* [deep-active-learning](https://github.com/ej0cl6/deep-active-learning): Python implementations of the following active learning algorithms
+*[PyTorch Active Learning](https://github.com/rmunro/pytorch_active_learning): Library for common Active Learning methods
+*[active-learning-workshop](https://github.com/Azure/active-learning-workshop):KDD 2018 Hands-on Tutorial: Active learning and transfer learning at scale with R and Python. [PDF](https://github.com/Azure/active-learning-workshop/blob/master/active_learning_workshop.pdf)
 
 
 ## Codebases
 
 - Modal 
+
+Built on scipy+sklearn
+
+
 - Scikit-activeml
 > https://www.preprints.org/manuscript/202103.0194/v1
 > https://pypi.org/project/scikit-activeml/
+
+Also built on scipy+sklearn
+
+
 - DeepAL
 > https://github.com/ej0cl6/deep-active-learning
 
@@ -45,4 +54,7 @@
 > https://adaptive.readthedocs.io/en/latest/index.html
 ![](https://adaptive.readthedocs.io/en/latest/_static/logo_docs.webm)
 > https://github.com/python-adaptive/adaptive/tree/v1.0.0
+
+- AliPy
+https://github.com/NUAA-AL/alipy
 
