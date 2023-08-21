@@ -90,4 +90,7 @@ Agnostic of pytorch/sklearn/tflow
 
 https://github.com/NUAA-AL/alipy
 
+- libact
+Hasnt been updated in 2 years
+https://github.com/ntucllab/libact
 
