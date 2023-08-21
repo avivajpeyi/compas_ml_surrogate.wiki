@@ -1,6 +1,7 @@
 # Active learning notes
 
-## Methods/Algos
+## Papers on Active learning 
+### Methods/Algos
 
 1. uncertainty-based sampling: least confident ([Lewis and Catlett](https://www.sciencedirect.com/science/article/pii/B978155860335650026X?via%3Dihub)), max margin and max entropy
 1. committee-based algorithms: vote entropy, consensus entropy and max disagreement ([Cohn et al.](http://www.cs.northwestern.edu/~pardo/courses/mmml/papers/active_learning/improving_generalization_with_active_learning_ML94.pdf))
@@ -12,7 +13,30 @@
 1. stream-based sampling ([Atlas et al.](https://papers.nips.cc/paper/261-training-connectionist-networks-with-queries-and-selective-sampling.pdf))
 1. active regression with max standard deviance sampling for Gaussian processes or ensemble regressors
 
+### General
+- Review paper: https://arxiv.org/abs/2009.00236
+- Book on Active learning: https://www.manning.com/books/human-in-the-loop-machine-learning
+
+
+
+## Tutorials/worksops
+
+* PyTorch implementations: https://github.com/rmunro/pytorch_active_learning
+* 
+
+
+
 ## Codebases
 
 ### 1. Modal 
 
+
+
+### 2. Scikit-activeml
+
+https://www.preprints.org/manuscript/202103.0194/v1
+https://pypi.org/project/scikit-activeml/
+
+### 3. DeepAL
+
+https://github.com/ej0cl6/deep-active-learning
