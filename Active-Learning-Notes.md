@@ -45,6 +45,15 @@ Built on scipy+sklearn
 
 Also built on scipy+sklearn
 
+- Baal
+
+A " Bayesian active learning library" 
+Built on pytorch 
+Seems like focus on images
+
+https://baal.readthedocs.io/en/latest/
+https://arxiv.org/abs/2006.09916
+
 
 - DeepAL
 > https://github.com/ej0cl6/deep-active-learning
@@ -56,5 +65,8 @@ Also built on scipy+sklearn
 > https://github.com/python-adaptive/adaptive/tree/v1.0.0
 
 - AliPy
+Agnostic of pytorch/sklearn/tflow 
+
 https://github.com/NUAA-AL/alipy
+
 
