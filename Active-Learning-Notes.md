@@ -33,15 +33,16 @@
 
 ## Codebases
 
-### 1. Modal 
+- Modal 
+- Scikit-activeml
+> https://www.preprints.org/manuscript/202103.0194/v1
+> https://pypi.org/project/scikit-activeml/
+- DeepAL
+> https://github.com/ej0cl6/deep-active-learning
 
+-adaptive
+> Adaptive sampling technique for 'learning' functional representation of the data
+> https://adaptive.readthedocs.io/en/latest/index.html
+![](https://adaptive.readthedocs.io/en/latest/_static/logo_docs.webm)
+> https://github.com/python-adaptive/adaptive/tree/v1.0.0
 
-
-### 2. Scikit-activeml
-
-https://www.preprints.org/manuscript/202103.0194/v1
-https://pypi.org/project/scikit-activeml/
-
-### 3. DeepAL
-
-https://github.com/ej0cl6/deep-active-learning
