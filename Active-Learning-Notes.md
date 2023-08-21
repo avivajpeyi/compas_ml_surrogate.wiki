@@ -13,10 +13,15 @@
 1. stream-based sampling ([Atlas et al.](https://papers.nips.cc/paper/261-training-connectionist-networks-with-queries-and-selective-sampling.pdf))
 1. active regression with max standard deviance sampling for Gaussian processes or ensemble regressors
 
+
+
+
 ### General
 - Review paper: https://arxiv.org/abs/2009.00236
 - Book on Active learning: https://www.manning.com/books/human-in-the-loop-machine-learning
-
+- "Towards Robust Deep Active Learning for Scientific Computing" https://arxiv.org/abs/2201.12632
+- Deep bayesian active learning + image https://arxiv.org/abs/1703.02910
+- A Comparative Survey of Deep Active Learning: https://arxiv.org/abs/2203.13450
 
 
 ## Tutorials/worksops
