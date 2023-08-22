@@ -1,6 +1,6 @@
 # Active learning notes
 
-{toc}
+:toc:
 
 ## Papers on Active learning 
 ### Methods/Algos
