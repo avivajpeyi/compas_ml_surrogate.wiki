@@ -1,7 +1,5 @@
 # Active learning notes
 
-:toc:
-
 ## Papers on Active learning 
 ### Methods/Algos
 
@@ -63,18 +61,23 @@ Presents SWAG, an easy way to create ensembles.
 
 ## Codebases
 
-- Modal 
-
+1. Modal 
 Built on scipy+sklearn
 
 
-- Scikit-activeml
+2. gpax
+
+Gaussian processes + active learning! 
+Very new, uses JAX ❤️ 
+https://github.com/ziatdinovmax/gpax/- gpax
+
+3. Scikit-activeml
 > https://www.preprints.org/manuscript/202103.0194/v1
 > https://pypi.org/project/scikit-activeml/
 
 Also built on scipy+sklearn
 
-- Baal
+3. Baal
 
 A " Bayesian active learning library" 
 Built on pytorch 
@@ -84,21 +87,21 @@ https://baal.readthedocs.io/en/latest/
 https://arxiv.org/abs/2006.09916
 
 
-- DeepAL
+4. DeepAL
 > https://github.com/ej0cl6/deep-active-learning
 
--adaptive
+5. adaptive
 > Adaptive sampling technique for 'learning' functional representation of the data
 > https://adaptive.readthedocs.io/en/latest/index.html
 ![](https://adaptive.readthedocs.io/en/latest/_static/logo_docs.webm)
 > https://github.com/python-adaptive/adaptive/tree/v1.0.0
 
-- AliPy
+6. AliPy
 Agnostic of pytorch/sklearn/tflow 
 
 https://github.com/NUAA-AL/alipy
 
-- libact
+7. libact
 Features the [active learning by learning](http://www.csie.ntu.edu.tw/~htlin/paper/doc/aaai15albl.pdf) meta-strategy that allows the machine to automatically learn the best strategy on the fly. 
 
 Works with sklearn
@@ -107,8 +110,4 @@ Hasnt been updated in 2 years
 https://github.com/ntucllab/libact
 
 
-- gpax
 
-Gaussian processes + active learning! 
-Very new, uses JAX ❤️ 
-https://github.com/ziatdinovmax/gpax/
