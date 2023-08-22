@@ -43,6 +43,17 @@ Presents SWAG, an easy way to create ensembles.
 
 * [Bayesian Active Learning for Classification and Preference Learning](https://arxiv.org/pdf/1112.5745.pdf) (Houlsby et al. 2011) Fundamental paper on one of the main heuristic BALD.
 
+
+### GP and active learning
+
+- [Exploration of lattice Hamiltonians for functional and structural discovery via Gaussian process-based exploration–exploitation](https://pubs.aip.org/aip/jap/article/128/16/164304/568362/Exploration-of-lattice-Hamiltonians-for-functional)
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*FwG-cE5ABw_KMUrkJ_o2vQ.jpeg)
+
+- [Active Learning for Deep Gaussian Process Surrogates](https://www.tandfonline.com/doi/full/10.1080/00401706.2021.2008505)
+
+- [Actively learning GP dynamics](https://arxiv.org/abs/1911.09946)
+
+
 ### General
 - Review paper: https://arxiv.org/abs/2009.00236
 - Book on Active learning: https://www.manning.com/books/human-in-the-loop-machine-learning
@@ -70,7 +81,9 @@ https://github.com/modAL-python/modAL
 2. gpax
 
 Gaussian processes + active learning! 
-Very new, uses JAX ❤️ 
+Very new, uses JAX ❤️ + numpyro
+Problem: unstable/
+
 https://github.com/ziatdinovmax/gpax/
 
 
