@@ -64,13 +64,15 @@ Presents SWAG, an easy way to create ensembles.
 1. Modal 
 
 Built on scipy+sklearn
+https://github.com/modAL-python/modAL
 
 
 2. gpax
 
 Gaussian processes + active learning! 
 Very new, uses JAX ❤️ 
-https://github.com/ziatdinovmax/gpax/- gpax
+https://github.com/ziatdinovmax/gpax/
+
 
 
 3. Scikit-activeml
