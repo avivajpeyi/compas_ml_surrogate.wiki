@@ -14,11 +14,18 @@ Illya's suggestion:
 - Draw x from Poisson(mean=k)
 
 ```
-n_dcos= Poisson(lambda=l).sample(n_trails) 
+lnl_vals = zeros(n_bootstraps)
 
-seeds = [COMPAS.sample(i) for i in n_trials]
+for i in n_bootstraps:
+   n_dcos= Poisson(lambda=l).sample() 
+   compas_seeds = original_compas_population_seeds.sample(n_dcos)
+   lnl_vals = likelihood(data, compas_seeds)
+
+lnl = median(lnl_vals)
+unc = std(lnl_vals)
 
 ```
+
 
 
 
