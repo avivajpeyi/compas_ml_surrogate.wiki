@@ -26,3 +26,23 @@ lnl = likelihood(data, original_compas_seeds)
 ```
 
 
+---
+
+1. Tests with LnL unc
+Ilya predicts uncertainty in LnL ~ uncertainty in N detections. 
+Uncertainty in LnL will increase with more detections.
+
+Tests for increasing number of bootstraps
+- simulate population
+- get LnL + 1000 bootstrap Lnl
+- see what the Std(bootstrap lnl) is for different number of bootstraps
+- also store the number of detections for all bootstrap events
+
+
+
+
+
+
+
+2. GPU
+
