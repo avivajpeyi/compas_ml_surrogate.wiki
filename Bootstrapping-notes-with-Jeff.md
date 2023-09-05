@@ -26,5 +26,3 @@ lnl = likelihood(data, original_compas_seeds)
 ```
 
 
-
-
