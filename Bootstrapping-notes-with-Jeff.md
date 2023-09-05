@@ -39,10 +39,5 @@ Tests for increasing number of bootstraps
 - also store the number of detections for all bootstrap events
 
 
-
-
-
-
-
 2. GPU
 
