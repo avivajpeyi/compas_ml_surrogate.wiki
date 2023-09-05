@@ -14,15 +14,15 @@ Illya's suggestion:
 - Draw x from Poisson(mean=k)
 
 ```
-lnl_vals = zeros(n_bootstraps)
+bootstrap_lnl_vals = zeros(n_bootstraps)
 
 for i in n_bootstraps:
    n_dcos= Poisson(lambda=l).sample() 
    compas_seeds = original_compas_population_seeds.sample(n_dcos)
-   lnl_vals[i] = likelihood(data, compas_seeds)
+   bootstrap_lnl_vals[i] = likelihood(data, compas_seeds)
 
 unc = std(lnl_vals)
-lnl = median(lnl_vals)
+lnl = likelihood(data, original_compas_seeds)
 ```
 
 
